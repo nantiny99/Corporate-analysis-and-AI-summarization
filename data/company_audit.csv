@@ -1,0 +1,51 @@
+Company ID,Company,Status,Industry,State,Financial Years,Latest FY,Revenue,Revenue Growth (%),Net Profit,Operating Cash Flow,Negative Net Profit,Negative Operating CF,Directors,Shareholders,Litigation Cases,Audit Opinion
+SYN-000029,Unity Global Trading Sdn. Bhd.,Active,Retail,Selangor,3,2024.0,5352856.0,2.3529184560106757,96805.0,113617.0,False,False,5,4,0,Unqualified
+SYN-000067,Jaya Prima Travel Sdn. Bhd.,Active,Hospitality,Kuala Lumpur,3,2024.0,43292441.0,-6.812727023545261,-7515861.0,-5939447.0,True,True,4,3,0,Unqualified
+SYN-000148,Indah Prima Medical Sdn. Bhd.,Active,Healthcare,Kelantan,3,2024.0,4835417.0,-9.46205626424539,-1080511.0,-818980.0,True,True,5,4,0,Unqualified
+SYN-000165,Teguh Kirana Freight Sdn. Bhd.,Active,Logistics,Pulau Pinang,3,2024.0,21522626.0,43.07109845786578,913861.0,1528498.0,False,False,5,2,1,Unqualified
+SYN-000217,Teguh Bestari Learning Sdn. Bhd.,Active,Education,Selangor,3,2024.0,5606840.0,36.700315685071715,386389.0,523695.0,False,False,2,2,0,Unqualified
+SYN-000267,Global Everbright Store Sdn. Bhd.,Active,Retail,Kuala Lumpur,3,2024.0,19374478.0,7.300793133450338,473200.0,965505.0,False,False,3,2,5,Unqualified
+SYN-000282,Delima Pacific Academy Sdn. Bhd.,Active,Education,Kuala Lumpur,3,2024.0,27546638.0,3.4715271891190413,1865751.0,3786808.0,False,False,2,2,0,Unqualified
+SYN-000286,Cahaya Seri Catering Sdn. Bhd.,Active,Food & Beverage,Sabah,2,2024.0,4419464.0,5.089717554964784,178923.0,220184.0,False,False,3,2,6,Unqualified
+SYN-000302,Global Pacific Perunding Sdn. Bhd.,Active,Professional Services,Perak,0,,,,,,,,3,3,0,
+SYN-000333,Gemilang Harmoni Enterprise Sdn. Bhd.,Active,Retail,Sarawak,0,,,,,,,,3,3,0,
+SYN-000381,Cahaya Harmoni Hotel Sdn. Bhd.,Active,Hospitality,Kedah,3,2024.0,16436671.0,36.51207612471691,975406.0,1197487.0,False,False,2,3,0,Unqualified
+SYN-000397,Pacific Pacific Education Sdn. Bhd.,Active,Education,Selangor,2,2024.0,6863227.0,6.3870416405539014,371117.0,574147.0,False,False,4,4,6,Unqualified
+SYN-000451,Mutiara Delima Bakery Sdn. Bhd.,Active,Food & Beverage,Kuala Lumpur,3,2024.0,2083984.0,-7.37161380422458,-275562.0,-138894.0,True,True,5,4,2,Unqualified
+SYN-000476,Kirana Everbright Packaging Sdn. Bhd.,Active,Manufacturing,Sarawak,3,2024.0,24205023.0,-20.24158029666743,268633.0,1431040.0,False,False,4,1,0,Unqualified
+SYN-000510,Seri Jaya Store Sdn. Bhd.,Active,Retail,Kuala Lumpur,3,2024.0,4369846.0,-20.906390409679517,35641.0,166918.0,False,False,4,2,0,Unqualified
+SYN-000511,Sinar Everbright Trading Sdn. Bhd.,Active,Retail,Kuala Lumpur,3,2024.0,1115956.0,-20.67855208482896,3710.0,16385.0,False,False,5,4,0,Unqualified
+SYN-000545,Cahaya Golden Systems Sdn. Bhd.,Winding up,Technology,Selangor,3,2024.0,13006124.0,2.4627699568094314,1278980.0,1326836.0,False,False,3,3,8,Unqualified
+SYN-000546,Gemilang Mega Systems Sdn. Bhd.,Active,Technology,Pulau Pinang,3,2024.0,266012466.0,19.93520610264492,16807864.0,23986394.0,False,False,2,2,0,Unqualified
+SYN-000640,Teguh Bestari Medical Sdn. Bhd.,Active,Healthcare,Sabah,3,2024.0,1160005.0,6.392511466953803,90125.0,168772.0,False,False,2,2,6,Unqualified
+SYN-000657,Mega Mutiara Catering Sdn. Bhd.,Active,Food & Beverage,Pulau Pinang,3,2024.0,32080974.0,-6.2419650152280575,-4470415.0,-4455929.0,True,True,4,3,0,Unqualified
+SYN-000674,Indah Bestari Hotel Sdn. Bhd.,Active,Hospitality,Selangor,3,2024.0,38796380.0,4.7538379123312176,2486546.0,4413850.0,False,False,3,3,2,Unqualified
+SYN-000677,Mega Murni Klinik Sdn. Bhd.,Active,Healthcare,Selangor,3,2024.0,16938873.0,38.78593229876585,1632511.0,2333215.0,False,False,5,4,5,Unqualified
+SYN-000783,Seri Everbright Klinik Sdn. Bhd.,Active,Healthcare,Kedah,3,2024.0,57991924.0,20.187352581600443,3850478.0,6121061.0,False,False,2,1,1,Unqualified
+SYN-000785,Sejahtera Cahaya Technologies Sdn. Bhd.,Active,Technology,Kuala Lumpur,3,2024.0,13376691.0,-10.703659004929937,-2692538.0,-1760880.0,True,True,5,1,0,Unqualified
+SYN-000802,Sinar Gemilang Associates Sdn. Bhd.,Active,Professional Services,Kuala Lumpur,1,2024.0,27799367.0,,-2575829.0,-1727574.0,True,True,5,3,0,Unqualified
+SYN-000923,Everbright Mega Kopi Sdn. Bhd.,Active,Food & Beverage,Kuala Lumpur,3,2024.0,31626551.0,-23.104161337914682,164641.0,917889.0,False,False,4,3,0,Unqualified
+SYN-001070,Jaya Mega Consulting Sdn. Bhd.,Active,Professional Services,Selangor,3,2024.0,33648817.0,8.126849046173588,3597121.0,4182287.0,False,False,4,3,2,Unqualified
+SYN-001085,Global Murni Plastik Sdn. Bhd.,Active,Manufacturing,Perak,3,2024.0,24762011.0,4.293449677632637,1176507.0,2991477.0,False,False,5,4,0,Unqualified
+SYN-001102,Seri Maju Digital Sdn. Bhd.,Active,Technology,Kuala Lumpur,3,2024.0,56636796.0,43.50888117856647,6750598.0,7537380.0,False,False,3,3,0,Unqualified
+SYN-001158,Bestari Kirana Ladang Sdn. Bhd.,Active,Agriculture,Selangor,1,2024.0,62464139.0,,-4128397.0,-1055947.0,True,True,4,3,0,Unqualified
+SYN-001199,Harmoni Murni Catering Sdn. Bhd.,Active,Food & Beverage,Selangor,3,2024.0,12287997.0,20.613687065513822,491443.0,599176.0,False,False,3,2,0,Unqualified
+SYN-001203,Pacific Seri Freight Sdn. Bhd.,Active,Logistics,Selangor,0,,,,,,,,2,3,1,
+SYN-001212,Sinar Sinar Pelancongan Sdn. Bhd.,Winding up,Hospitality,Kuala Lumpur,3,2024.0,4512871.0,-21.849756407749858,38566.0,109310.0,False,False,3,3,8,Unqualified
+SYN-001253,Everbright Teguh Hotel Sdn. Bhd.,Active,Hospitality,Selangor,2,2024.0,6520818.0,4.7151895380166415,268761.0,602464.0,False,False,5,2,0,Unqualified
+SYN-001294,Maju Jaya Management Sdn. Bhd.,Active,Professional Services,Pahang,1,2024.0,10153873.0,,-843149.0,-164558.0,True,True,5,4,0,Unqualified
+SYN-001298,Mutiara Delima Agro Sdn. Bhd.,Active,Agriculture,Kuala Lumpur,1,2024.0,74303529.0,,-3658575.0,-1575359.0,True,True,4,3,0,Unqualified
+SYN-001355,Teguh Cahaya Medical Sdn. Bhd.,Active,Healthcare,Kuala Lumpur,3,2024.0,26191548.0,-20.744381421946954,517279.0,2674993.0,False,False,2,1,0,Unqualified
+SYN-001389,Everbright Prima Homestay Sdn. Bhd.,Active,Hospitality,Selangor,3,2024.0,59059072.0,40.40048095408785,4008508.0,7644603.0,False,False,5,3,8,Unqualified
+SYN-001455,Sejahtera Kirana Engineering Sdn. Bhd.,Active,Construction,Terengganu,3,2024.0,8195177.0,6.348374176758729,217029.0,528360.0,False,False,2,2,0,Unqualified
+SYN-001457,Maju Murni Consulting Sdn. Bhd.,Active,Professional Services,Labuan,3,2024.0,25651015.0,16.463273386557137,2221843.0,2590637.0,False,False,5,1,0,Unqualified
+SYN-001472,Everbright Murni Plastik Sdn. Bhd.,Active,Manufacturing,Pulau Pinang,3,2024.0,11475475.0,38.54356716024366,578277.0,1305502.0,False,False,2,2,0,Unqualified
+SYN-001529,Jaya Unity Precision Sdn. Bhd.,Active,Manufacturing,Sarawak,3,2024.0,16145308.0,20.20139249297995,745161.0,1894791.0,False,False,5,3,0,Unqualified
+SYN-001560,Prima Global Builders Sdn. Bhd.,Active,Construction,Selangor,1,2024.0,4156184.0,,-199449.0,-30647.0,True,True,4,4,0,Unqualified
+SYN-001569,Unity Maju Makanan Sdn. Bhd.,Active,Food & Beverage,Kelantan,3,2024.0,6263314.0,3.332031092753625,195075.0,632801.0,False,False,5,4,0,Unqualified
+SYN-001618,Sejahtera Kirana Resort Sdn. Bhd.,Active,Hospitality,Perlis,3,2024.0,8185760.0,-9.495430524041907,-1262512.0,-1048216.0,True,True,2,1,0,Unqualified
+SYN-001645,Unity Cahaya Bina Sdn. Bhd.,Active,Construction,Kuala Lumpur,3,2024.0,21288282.0,3.6741651035960894,930777.0,1706146.0,False,False,3,3,0,Unqualified
+SYN-001829,Murni Bestari Tech Sdn. Bhd.,Active,Technology,Labuan,3,2024.0,15810227.0,5.130836473027445,1497176.0,2391807.0,False,False,2,2,2,Unqualified
+SYN-001894,Kirana Mutiara Farm Sdn. Bhd.,Active,Agriculture,Labuan,3,2024.0,7278405.0,7.366878674212318,278301.0,427631.0,False,False,2,3,3,Unqualified
+SYN-001969,Mutiara Seri Runcit Sdn. Bhd.,Active,Retail,Kuala Lumpur,3,2024.0,33000675.0,5.847397411673517,904720.0,2370377.0,False,False,3,3,1,Unqualified
+SYN-001970,Teguh Sinar Food Sdn. Bhd.,Active,Food & Beverage,Kuala Lumpur,2,2024.0,20207092.0,11.848683098039986,944841.0,2089111.0,False,False,3,2,5,Unqualified
