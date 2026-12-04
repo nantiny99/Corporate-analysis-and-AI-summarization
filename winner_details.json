@@ -1,0 +1,19 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "review_sample": [
+    "SYN-000165",
+    "SYN-000067",
+    "SYN-000302",
+    "SYN-000545",
+    "SYN-000029"
+  ],
+  "weights": {
+    "accuracy": 0.35,
+    "coverage": 0.3,
+    "usefulness": 0.2,
+    "clarity": 0.15
+  },
+  "quality_score": 4.0,
+  "material_errors_in_sample": 0
+}

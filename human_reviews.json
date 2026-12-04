@@ -1,0 +1,137 @@
+[
+  {
+    "model": "gemini",
+    "id": "SYN-000165",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "groq",
+    "id": "SYN-000165",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "qwen",
+    "id": "SYN-000165",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "gemini",
+    "id": "SYN-000067",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "groq",
+    "id": "SYN-000067",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "qwen",
+    "id": "SYN-000067",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "gemini",
+    "id": "SYN-000302",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "groq",
+    "id": "SYN-000302",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "qwen",
+    "id": "SYN-000302",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "gemini",
+    "id": "SYN-000545",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "groq",
+    "id": "SYN-000545",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "qwen",
+    "id": "SYN-000545",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "gemini",
+    "id": "SYN-000029",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "groq",
+    "id": "SYN-000029",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  },
+  {
+    "model": "qwen",
+    "id": "SYN-000029",
+    "accuracy": 4,
+    "coverage": 4,
+    "usefulness": 4,
+    "clarity": 4,
+    "material_error": 0
+  }
+]
